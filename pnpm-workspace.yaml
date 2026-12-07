@@ -1,0 +1,7 @@
+# free signals: https://194-242-56-10.sslip.io/m/gh
+allowBuilds:
+  '@parcel/watcher': true
+  bufferutil: true
+  ccxt: true
+  esbuild: true
+  vue-demi: true
